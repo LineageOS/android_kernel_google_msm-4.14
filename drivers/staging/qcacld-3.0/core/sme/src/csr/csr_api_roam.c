@@ -15511,7 +15511,8 @@ static void csr_set_mgmt_enc_type(struct csr_roam_profile *profile,
 		 profile->mgmt_encryption_type,
 		 profile->MFPEnabled, profile->MFPRequired);
 
-	if (profile->MFPEnabled)
+	if (profile->MFPEnabled ||
+	    (profile->MFPCapable && csr_is_mfpc_capable(&ies->RSN)))
 		csr_join_req->MgmtEncryptionType =
 					profile->mgmt_encryption_type;
 	else
