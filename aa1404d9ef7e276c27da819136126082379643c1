@@ -141,6 +141,24 @@
       "parentUuid": "446e65af_2b84aa09",
       "revId": "aa1404d9ef7e276c27da819136126082379643c1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "66e5c3d3_3300d848",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-21T22:04:57Z",
+      "side": 1,
+      "message": "I\u0027m fully expecting the upstream change to not pick clean and need to be backported",
+      "parentUuid": "455999d2_cd699e15",
+      "revId": "aa1404d9ef7e276c27da819136126082379643c1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
