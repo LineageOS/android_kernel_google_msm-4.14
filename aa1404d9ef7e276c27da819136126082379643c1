@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5fb1e390_4891b695",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36608
+      },
+      "writtenOn": "2026-12-21T20:34:12Z",
+      "side": 1,
+      "message": "Qualcomm [moved the PMF decision to vdev crypto](https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qcacld-3.0/commit/b677b9e6ec19225eaba3c7a151b53484869f5300) and [removed the legacy fallback](https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qcacld-3.0/commit/d03d10bcd10dd6efb1463dbcaa40195648938722). In February 2020, [CR 2612342](https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qcacld-3.0/commit/2d0aebada0f535d64fd7a1d45270ed3f0e640c92) fixed reconnect failures by reusing the [MFPC check](https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qcacld-3.0/commit/dc8baf36c38e6602309f5f5b68392d43a0d549f7) for joins without requiring MFPR. In May, [CR 2677988](https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qcacld-3.0/commit/1e668c3ba6d5930afb1746ce0c20e7a9ef63dd50) made the STA advertise PMF only when both peers support it.\n\nThis patch applies the same rule to coral\u0027s legacy management cipher selection and RSN IE construction.",
+      "revId": "aa1404d9ef7e276c27da819136126082379643c1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
