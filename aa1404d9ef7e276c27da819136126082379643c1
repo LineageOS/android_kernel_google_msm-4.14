@@ -176,6 +176,42 @@
       "message": "I looked, the change is spidered across a few in sm8350 that don\u0027t back port with any level reasonable effort.\n\nJust gonna call this a win.",
       "revId": "aa1404d9ef7e276c27da819136126082379643c1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "83fab423_b9fc4b2f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36608
+      },
+      "writtenOn": "2026-12-21T22:33:46Z",
+      "side": 1,
+      "message": "I checked the [SDM845, SDM710 and SM8350 tags](https://noahhhi.github.io/coral-wifi-pmf-fix/#qualcomm). The first two still use the legacy check. Both SM8350 tags use vdev crypto and would need a wider backport.",
+      "parentUuid": "66e5c3d3_3300d848",
+      "revId": "aa1404d9ef7e276c27da819136126082379643c1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c9d6dc6_e575a808",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36608
+      },
+      "writtenOn": "2026-12-21T22:33:46Z",
+      "side": 1,
+      "message": "Thanks for merging. On the same 5 GHz hotspot, median download throughput was 14.4 Mbps stock and 606.1 Mbps patched. The RX MPDU/A-MPDU ratio went from 1.0 to 20.7. [Test results](https://noahhhi.github.io/coral-wifi-pmf-fix/)",
+      "parentUuid": "d9089752_779a0003",
+      "revId": "aa1404d9ef7e276c27da819136126082379643c1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
