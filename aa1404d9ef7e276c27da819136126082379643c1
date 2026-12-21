@@ -105,6 +105,24 @@
       "parentUuid": "5d0082a3_7509ba01",
       "revId": "aa1404d9ef7e276c27da819136126082379643c1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "446e65af_2b84aa09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36608
+      },
+      "writtenOn": "2026-12-21T21:03:49Z",
+      "side": 1,
+      "message": "Qualcomm’s [JOIN fix](https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/wlan/qcacld-3.0/-/commit/2d0aebada0f535d64fd7a1d45270ed3f0e640c92) and [RSN IE fix](https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/wlan/qcacld-3.0/-/commit/1e668c3ba6d5930afb1746ce0c20e7a9ef63dd50) rely on vdev crypto. On the [legacy path still used in 5.2.03.33S](https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/wlan/qcacld-3.0/-/blob/400330f54e7577e3592d21a56dd04c1b6e0fab05/core/sme/src/csr/csr_api_roam.c#L16643), this patch sets the management cipher when both peers advertise MFPC.",
+      "parentUuid": "b005c467_952541bc",
+      "revId": "aa1404d9ef7e276c27da819136126082379643c1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
