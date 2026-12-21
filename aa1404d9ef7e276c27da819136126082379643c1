@@ -69,6 +69,42 @@
       "parentUuid": "d30c328b_e089167a",
       "revId": "aa1404d9ef7e276c27da819136126082379643c1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b005c467_952541bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36608
+      },
+      "writtenOn": "2026-12-21T20:52:56Z",
+      "side": 1,
+      "message": "Thanks, I checked later Qualcomm tags including LA.UM.8.1.r1-17800-sm8150.0 (5.2.03.33D) and LA.UM.9.1.c11-56900-SMxxx0.QSSI13.0 (5.2.03.33S). Both still check `MFPEnabled` when [selecting](https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/wlan/qcacld-3.0/-/blob/0142ff53b46db4eefee9304fd9b1743defc40a6c/core/sme/src/csr/csr_api_roam.c#L16606-16610) and [advertising](https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/wlan/qcacld-3.0/-/blob/0142ff53b46db4eefee9304fd9b1743defc40a6c/core/sme/src/csr/csr_util.c#L4229-4236) the management cipher. The two fixes above use vdev crypto and neither applies cleanly to coral. I couldn\u0027t find a direct cherry-pick for the legacy path.",
+      "parentUuid": "91162c08_a84305e2",
+      "revId": "aa1404d9ef7e276c27da819136126082379643c1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4469d9de_65dc2b70",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36608
+      },
+      "writtenOn": "2026-12-21T20:52:56Z",
+      "side": 1,
+      "message": "Verified on a Pixel 4 XL with PMF disabled, optional and required on both 2.4 and 5 GHz.",
+      "parentUuid": "5d0082a3_7509ba01",
+      "revId": "aa1404d9ef7e276c27da819136126082379643c1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
