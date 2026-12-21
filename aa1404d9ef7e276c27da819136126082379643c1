@@ -33,6 +33,24 @@
       "message": "@noahhhhm@gmail.com leave V+ vote please",
       "revId": "aa1404d9ef7e276c27da819136126082379643c1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d30c328b_e089167a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36608
+      },
+      "writtenOn": "2026-12-21T20:43:32Z",
+      "side": 1,
+      "message": "I reproduced the optional PMF slowdown on coral (5.2.03.9H). 5.2.03.32Q may also be affected. It still checks `MFPEnabled` when [selecting the management cipher](https://github.com/CodeLinaro-mirror/la_platform_vendor_qcom-opensource_wlan_qcacld-3.0/blob/7ab74a0a80316cb231b2add50c491421d99c952d/core/sme/src/csr/csr_api_roam.c#L16599-L16613) and [writing it into the RSN IE](https://github.com/CodeLinaro-mirror/la_platform_vendor_qcom-opensource_wlan_qcacld-3.0/blob/7ab74a0a80316cb231b2add50c491421d99c952d/core/sme/src/csr/csr_util.c#L4225-L4262).\n\nThe nio versions I checked (5.2.022.4U, 5.2.022.6P, 5.2.022.7R and 5.2.022.12B) use the [vdev MFPC and management cipher check](https://github.com/LineageOS/android_kernel_motorola_sm8250/blob/51bedf5f3ced41940462c10ac087024e314f6f58/drivers/staging/qcacld-3.0/core/mac/src/pe/lim/lim_process_sme_req_messages.c#L1161-L1191) described above, so they appear unaffected by this specific bug. I only tested coral on hardware.",
+      "parentUuid": "5fb1e390_4891b695",
+      "revId": "aa1404d9ef7e276c27da819136126082379643c1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
