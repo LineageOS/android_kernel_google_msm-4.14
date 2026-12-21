@@ -16,6 +16,24 @@
       "message": "Please for the love of God cut the commit msg down.\n\nAnd please just clearly explain what this is for. I\u0027m not going to read a 4 page essay to discern what\u0027s going on",
       "revId": "ef0475b972590dbc5f99cae948851884a6cb7060",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "021108aa_f47e7870",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36608
+      },
+      "writtenOn": "2026-12-21T19:30:25Z",
+      "side": 1,
+      "message": "Thanks for the feedback. I\u0027ve shortened the commit message and clarified the fix.\n\nI\u0027d previously seen reports of the same slowdown with optional PMF. The [Xiaomi Mi MIX 2 proposal](https://review.lineageos.org/c/LineageOS/android_kernel_xiaomi_msm8998/+/511996) and [Sony Xperia XZ1 Compact fix](https://github.com/mirvora/android_kernel_sony_lilac/commit/150d35905cddf9f34b505d49385c4417c04b78a3) suggest it\u0027s worth checking other devices that share this qcacld-3.0 code. I only have a Pixel 4 XL to test with.",
+      "parentUuid": "8b06f9b2_f1083360",
+      "revId": "ef0475b972590dbc5f99cae948851884a6cb7060",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
