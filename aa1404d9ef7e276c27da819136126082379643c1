@@ -212,6 +212,23 @@
       "parentUuid": "d9089752_779a0003",
       "revId": "aa1404d9ef7e276c27da819136126082379643c1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f61daa1_f84ad2b9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36608
+      },
+      "writtenOn": "2026-12-22T01:44:27Z",
+      "side": 1,
+      "message": "An AI-assisted scan of Qualcomm tags and LineageOS kernels found the same required-only PMF check in 27 kernel branches. With optional PMF, this can break Block Ack negotiation and reduce throughput.\n\n[Driver ranges, device list and backport tools](https://noahhhi.github.io/coral-wifi-pmf-fix/optional-pmf.html#scope)",
+      "revId": "aa1404d9ef7e276c27da819136126082379643c1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
